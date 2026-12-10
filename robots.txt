@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haihoang189-byte.github.io/sitemap.xml

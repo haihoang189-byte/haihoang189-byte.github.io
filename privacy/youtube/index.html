@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube API Privacy Notice — AI Content Factory Local</title>
+  <meta name="description" content="YouTube API Services compliance notice for AI Content Factory Local: channel access, video uploads, metadata, analytics, OAuth scopes, revocation, and data deletion.">
+  <link rel="canonical" href="https://haihoang189-byte.github.io/privacy/youtube/">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">AF</span>
+        <span>AI Content Factory Local</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/platforms/">Platforms</a>
+        <a href="/privacy/" class="active">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/data-deletion/">Data Deletion</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" data-set-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <button type="button" class="menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge badge-active">Active Integration</span>
+        <h1>YouTube API Services Privacy Notice</h1>
+        <div class="meta-line">
+          <span><strong>Application:</strong> AI Content Factory Local</span>
+          <span><strong>Last Updated:</strong> December 10, 2026</span>
+        </div>
+        <div class="pill-nav">
+          <a href="/privacy/">Unified Policy</a>
+          <a href="/privacy/youtube/" class="active">YouTube API</a>
+          <a href="/privacy/facebook/">Meta / Facebook</a>
+          <a href="/privacy/tiktok/">TikTok (Planned)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container doc-body">
+        <article class="card">
+          <h2>1. YouTube API Services Compliance</h2>
+          <p data-lang="en">AI Content Factory Local uses <strong>YouTube API Services</strong> (YouTube Data API v3 and YouTube Analytics API v2). By authorizing a channel with this application, the user acknowledges and agrees to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>. Google's data handling practices are governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+          <p data-lang="vi">AI Content Factory Local sử dụng <strong>YouTube API Services</strong> (YouTube Data API v3 và YouTube Analytics API v2). Khi ủy quyền kênh cho ứng dụng, người dùng đồng ý tuân thủ <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Điều khoản dịch vụ của YouTube</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+        </article>
+
+        <article class="card">
+          <h2>2. Authorized OAuth 2.0 Scopes &amp; Exact Usage</h2>
+          <div class="table-wrap" style="margin-top: 12px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Google OAuth Scope</th>
+                  <th>Operational Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>https://www.googleapis.com/auth/youtube.readonly</code></td>
+                  <td>Verify exact YouTube Channel ID (identity lock against mis-uploads), read channel details, and confirm uploaded video processing status.</td>
+                </tr>
+                <tr>
+                  <td><code>https://www.googleapis.com/auth/youtube.upload</code></td>
+                  <td>Upload original long-form videos and Shorts (defaulting to Private or owner-approved scheduled release) and attach custom thumbnails.</td>
+                </tr>
+                <tr>
+                  <td><code>https://www.googleapis.com/auth/youtube.force-ssl</code></td>
+                  <td>Manage video metadata (titles, descriptions, tags), playlists, and read/reply/moderate comments strictly on authorized owner-managed channels.</td>
+                </tr>
+                <tr>
+                  <td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td>
+                  <td>Retrieve channel and video performance analytics (views, watch time, average view duration, traffic sources) for internal editorial auditing where enabled.</td>
+                </tr>
+                <tr>
+                  <td><code>https://www.googleapis.com/auth/userinfo.email</code></td>
+                  <td>Confirm that the authorized Google account matches the expected channel owner during local OAuth setup.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>3. OAuth Authorization, Token Security &amp; Isolation</h2>
+          <ul>
+            <li><strong>Desktop Loopback OAuth:</strong> Local authorization runs via Google OAuth 2.0 Desktop App flow (<code>http://127.0.0.1</code> dynamic loopback) on the operator's workstation. No tokens pass through or are stored on this static GitHub Pages website.</li>
+            <li><strong>Per-Channel Isolation:</strong> Each configured YouTube channel uses an isolated local encrypted token (Windows DPAPI) and an immutable Channel ID lock. If an authenticated token does not match the target Channel ID, the workflow aborts immediately (fail-closed).</li>
+            <li><strong>Limited Use Adherence:</strong> Data obtained from Google/YouTube APIs is never sold, shared for advertising, or used to train third-party AI/ML models.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>4. Token Revocation &amp; Data Deletion</h2>
+          <p data-lang="en">You can revoke AI Content Factory Local's access to your Google/YouTube account at any time via the <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings (Third-Party Access)</a> page. Revoking access immediately invalidates OAuth refresh and access tokens. To request deletion of all locally stored credential files, publish ledgers, or analytics snapshots, follow our <a href="/data-deletion/">Data Deletion Instructions</a> or email <a href="mailto:hoang.trando2013@gmail.com">hoang.trando2013@gmail.com</a>.</p>
+          <p data-lang="vi">Bạn có thể thu hồi quyền truy cập của AI Content Factory Local bất cứ lúc nào tại trang <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Cài đặt bảo mật Google</a>. Sau khi thu hồi, mọi token OAuth sẽ lập tức mất hiệu lực. Để yêu cầu xóa các tệp lưu cục bộ, vui lòng xem <a href="/data-deletion/">Hướng dẫn xóa dữ liệu</a> hoặc gửi email tới <a href="mailto:hoang.trando2013@gmail.com">hoang.trando2013@gmail.com</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI Content Factory Local &middot; Operated by Hai Tran</span>
+        <span><a href="/privacy/">Back to Unified Privacy Policy</a> &middot; <a href="/data-deletion/">Data Deletion</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

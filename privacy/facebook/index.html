@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meta / Facebook Privacy Notice — AI Content Factory Local</title>
+  <meta name="description" content="Meta and Facebook Pages API privacy notice for AI Content Factory Local: Page permissions, data handling, Data Deletion Instructions URL, and planned Instagram readiness.">
+  <link rel="canonical" href="https://haihoang189-byte.github.io/privacy/facebook/">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">AF</span>
+        <span>AI Content Factory Local</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/platforms/">Platforms</a>
+        <a href="/privacy/" class="active">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/data-deletion/">Data Deletion</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" data-set-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <button type="button" class="menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge badge-active">Facebook Pages Active</span>
+        <span class="badge badge-planned" style="margin-left: 8px;">Instagram Planned</span>
+        <h1>Meta / Facebook Pages Privacy Notice</h1>
+        <div class="meta-line">
+          <span><strong>Application:</strong> AI Content Factory Local</span>
+          <span><strong>Last Updated:</strong> December 10, 2026</span>
+        </div>
+        <div class="pill-nav">
+          <a href="/privacy/">Unified Policy</a>
+          <a href="/privacy/youtube/">YouTube API</a>
+          <a href="/privacy/facebook/" class="active">Meta / Facebook</a>
+          <a href="/privacy/tiktok/">TikTok (Planned)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container doc-body">
+        <article class="card">
+          <h2>1. Official Meta Compliance URLs</h2>
+          <ul>
+            <li><strong>App Privacy Policy URL:</strong> <code>https://haihoang189-byte.github.io/privacy/</code> (and this Meta-specific page)</li>
+            <li><strong>Terms of Service URL:</strong> <code>https://haihoang189-byte.github.io/terms/</code></li>
+            <li><strong>Data Deletion Instructions URL:</strong> <code>https://haihoang189-byte.github.io/data-deletion/</code></li>
+          </ul>
+          <div class="callout callout-warn" style="margin-top: 12px;">
+            <strong>Static Website Transparency Note (Data Deletion Callback):</strong> This website is hosted on static GitHub Pages and serves a compliant <strong>Data Deletion Instructions URL</strong>. It does <em>not</em> execute a server-side <code>POST</code> Data Deletion Callback webhook (<code>signed_request</code>). If a future Meta App configuration requires a dynamic callback endpoint, a dedicated HTTPS backend endpoint will be evaluated and deployed separately.
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>2. Facebook Page Permissions &amp; Data Processed</h2>
+          <p data-lang="en">For owner-managed Facebook Fanpages explicitly connected to the local automation engine via Meta Graph API, the application processes only Page-level operational data authorized under the following permissions:</p>
+          <p data-lang="vi">Đối với các Facebook Fanpage thuộc quyền quản lý của chủ sở hữu được kết nối vào hệ thống cục bộ qua Meta Graph API, ứng dụng chỉ xử lý dữ liệu vận hành cấp Trang theo các quyền đã cấp:</p>
+          <ul>
+            <li><code>pages_show_list</code> — Identify authorized Pages and verify exact Page ID lock before any action.</li>
+            <li><code>pages_manage_posts</code> &amp; <code>publish_video</code> — Upload and schedule original Reels and direct videos to the locked Fanpage.</li>
+            <li><code>pages_read_engagement</code> &amp; <code>pages_read_user_content</code> — Read Page post status and basic engagement metrics to verify successful delivery.</li>
+            <li><code>pages_manage_engagement</code> &amp; <code>pages_manage_metadata</code> — Maintain Page publishing configuration and manage Page-level interactions strictly for authorized Pages.</li>
+          </ul>
+          <p data-lang="en"><strong>Isolation &amp; Storage:</strong> Page Access Tokens are encrypted locally via Windows DPAPI and strictly isolated per Fanpage and separate from YouTube credentials. No Meta user profiles, friend lists, or private personal messages of general consumers are harvested or resold.</p>
+          <p data-lang="vi"><strong>Cô lập &amp; Lưu trữ:</strong> Page Access Token được mã hóa cục bộ bằng Windows DPAPI, tách biệt hoàn toàn theo từng Fanpage và độc lập với token YouTube. Không thu thập hay mua bán hồ sơ cá nhân người dùng đại chúng.</p>
+        </article>
+
+        <article class="card">
+          <h2>3. Instagram Expansion Status (Planned Integration)</h2>
+          <p data-lang="en"><strong>Instagram API integration is currently PLANNED and NOT ACTIVE.</strong> No new Instagram permissions have been activated and no Instagram data is currently collected. If activated in the future upon owner approval, Instagram Reels publishing will follow Meta's official Instagram API with Facebook Login for Business and this policy will be updated accordingly.</p>
+          <p data-lang="vi"><strong>Tích hợp Instagram API hiện ở trạng thái DỰ KIẾN và CHƯA KÍCH HOẠT.</strong> Chưa có quyền Instagram API mới nào được bật và không có dữ liệu Instagram nào đang được thu thập. Khi chủ sở hữu phê duyệt kích hoạt về sau, chính sách này sẽ được cập nhật đúng thực tế.</p>
+        </article>
+
+        <article class="card">
+          <h2>4. Revoking Meta Access &amp; Deleting Data</h2>
+          <p>To revoke permissions at any time, go to your Facebook Account <strong>Settings &amp; Privacy &rarr; Settings &rarr; Business Integrations</strong> and remove the authorized application. To request complete removal of any locally stored Page tokens or publish logs, see our <a href="/data-deletion/">Data Deletion Instructions</a> or contact <a href="mailto:hoang.trando2013@gmail.com">hoang.trando2013@gmail.com</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI Content Factory Local &middot; Operated by Hai Tran</span>
+        <span><a href="/privacy/">Back to Unified Privacy Policy</a> &middot; <a href="/data-deletion/">Data Deletion</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

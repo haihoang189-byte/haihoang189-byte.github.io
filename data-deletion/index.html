@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Deletion &amp; Access Revocation — AI Content Factory Local</title>
+  <meta name="description" content="Official instructions to revoke OAuth permissions on Google/YouTube, Meta/Facebook, or future TikTok integrations and request full local data deletion from AI Content Factory Local.">
+  <link rel="canonical" href="https://haihoang189-byte.github.io/data-deletion/">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">AF</span>
+        <span>AI Content Factory Local</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/platforms/">Platforms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/data-deletion/" class="active">Data Deletion</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" data-set-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <button type="button" class="menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">User Control &amp; Compliance</span>
+        <h1 data-lang="en">Access Revocation &amp; Data Deletion Instructions</h1>
+        <h1 data-lang="vi">Hướng Dẫn Thu Hồi Quyền &amp; Yêu Cầu Xóa Dữ Liệu</h1>
+        <p class="lead" data-lang="en">Follow these step-by-step instructions to immediately revoke API access on any connected platform and request complete deletion of locally stored credentials, ledgers, or diagnostic logs.</p>
+        <p class="lead" data-lang="vi">Thực hiện theo các bước dưới đây để thu hồi ngay lập tức quyền truy cập API trên từng nền tảng và yêu cầu xóa hoàn toàn token cục bộ, sổ cái xuất bản và nhật ký kỹ thuật.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container doc-body">
+        <article class="card" id="google">
+          <span class="badge badge-active">Google / YouTube</span>
+          <h2>1. Revoke Google &amp; YouTube OAuth Access</h2>
+          <ol data-lang="en">
+            <li>Open your Google Account security permissions page: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.</li>
+            <li>Locate <strong>AI Content Factory Local</strong> (or <strong>AI Content Factory</strong>) under third-party apps and services.</li>
+            <li>Select the application and click <strong>Delete all connections you have with AI Content Factory</strong> / <strong>Remove Access</strong>.</li>
+            <li>Google immediately invalidates all issued OAuth access tokens and refresh tokens.</li>
+          </ol>
+          <ol data-lang="vi">
+            <li>Mở trang quản lý quyền ứng dụng Google: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.</li>
+            <li>Tìm mục <strong>AI Content Factory Local</strong> (hoặc <strong>AI Content Factory</strong>).</li>
+            <li>Chọn ứng dụng và bấm <strong>Xóa tất cả kết nối / Thu hồi quyền truy cập</strong>.</li>
+            <li>Google sẽ lập tức vô hiệu hóa toàn bộ access token và refresh token đã cấp.</li>
+          </ol>
+        </article>
+
+        <article class="card" id="meta">
+          <span class="badge badge-active">Meta / Facebook Pages</span>
+          <h2>2. Revoke Facebook / Meta Access (Meta Data Deletion Instructions)</h2>
+          <ol data-lang="en">
+            <li>Sign in to your Facebook account and navigate to <strong>Settings &amp; Privacy &rarr; Settings &rarr; Business Integrations</strong> (or visit <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener noreferrer">Facebook Business Integrations</a>).</li>
+            <li>Select the authorized integration associated with AI Content Factory Local.</li>
+            <li>Click <strong>Remove</strong> and confirm removal of Page permissions.</li>
+            <li>To confirm permanent erasure of any locally encrypted Page tokens and publish logs on the operator's workstation, submit a deletion request email as described in Section 4 below.</li>
+          </ol>
+          <ol data-lang="vi">
+            <li>Đăng nhập Facebook và mở <strong>Cài đặt &amp; quyền riêng tư &rarr; Cài đặt &rarr; Tiện ích tích hợp dành cho doanh nghiệp</strong> (<a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener noreferrer">Facebook Business Integrations</a>).</li>
+            <li>Chọn ứng dụng liên kết với AI Content Factory Local.</li>
+            <li>Bấm <strong>Gỡ (Remove)</strong> và xác nhận thu hồi quyền truy cập Trang.</li>
+            <li>Để xác nhận xóa hoàn toàn Page token mã hóa cục bộ và nhật ký xuất bản trên máy trạm, vui lòng gửi yêu cầu theo Mục 4 bên dưới.</li>
+          </ol>
+          <div class="callout callout-warn" style="margin-top: 12px;">
+            <strong>Meta Compliance Note:</strong> This page serves as our official <em>Data Deletion Instructions URL</em>. Because this public site is purely static (GitHub Pages), it does not expose a dynamic <code>POST</code> webhook callback endpoint. All deletion requests are processed directly on the local workstation and confirmed by email.
+          </div>
+        </article>
+
+        <article class="card" id="tiktok">
+          <span class="badge badge-planned">TikTok — Planned Integration</span>
+          <h2>3. Revoke TikTok Access (When Activated in the Future)</h2>
+          <p data-lang="en">TikTok API integration is currently <strong>not active</strong> and no TikTok user data is stored. Once activated in the future, you will be able to revoke access via the TikTok app: <strong>Profile &rarr; Menu &rarr; Settings and privacy &rarr; Security and permissions &rarr; Apps and services permissions</strong>, then remove the application.</p>
+          <p data-lang="vi">Tích hợp TikTok API hiện <strong>chưa kích hoạt</strong> và không lưu bất kỳ dữ liệu TikTok nào. Khi được kích hoạt về sau, bạn có thể thu hồi quyền trong ứng dụng TikTok tại <strong>Hồ sơ &rarr; Cài đặt và quyền riêng tư &rarr; Bảo mật và quyền &rarr; Quyền của ứng dụng và dịch vụ</strong>.</p>
+        </article>
+
+        <article class="card" id="local-deletion">
+          <span class="badge badge-security">Local Erasure Request</span>
+          <h2>4. Request Permanent Deletion of Local Data</h2>
+          <p data-lang="en">Because AI Content Factory Local runs on a private local workstation without a public cloud database, you can request permanent deletion of all locally stored OAuth tokens (DPAPI encrypted files), channel/page registry links, publish ledgers, and cached API logs by emailing:</p>
+          <p data-lang="vi">Do AI Content Factory Local vận hành trên máy trạm cục bộ không dùng cơ sở dữ liệu đám mây công khai, bạn có thể yêu cầu xóa vĩnh viễn mọi tệp OAuth token mã hóa DPAPI, liên kết sổ đăng ký kênh/Trang, sổ cái xuất bản và log API bằng cách gửi email tới:</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:hoang.trando2013@gmail.com?subject=%5BData%20Deletion%5D%20AI%20Content%20Factory%20Local">hoang.trando2013@gmail.com</a></li>
+            <li><strong>Subject:</strong> <code>[Data Deletion] AI Content Factory Local</code></li>
+            <li><strong>Information to include:</strong> The platform name (YouTube, Facebook, or TikTok) and the channel or Page name/URL whose local records should be erased.</li>
+            <li><strong>Completion Timeline:</strong> All matching local credentials and logs are permanently erased within <strong>7 business days</strong>, and written confirmation is sent back to your email address.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI Content Factory Local &middot; Operated by Hai Tran</span>
+        <span><a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Service</a> &middot; <a href="/contact/">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

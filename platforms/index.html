@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platform Integrations — AI Content Factory Local</title>
+  <meta name="description" content="Accurate disclosure of active platform integrations (YouTube, Facebook Pages) and planned future integrations (TikTok, Instagram) for AI Content Factory Local.">
+  <link rel="canonical" href="https://haihoang189-byte.github.io/platforms/">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">AF</span>
+        <span>AI Content Factory Local</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/platforms/" class="active">Platforms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/data-deletion/">Data Deletion</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" data-set-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <button type="button" class="menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Multi-Platform Architecture</span>
+        <h1 data-lang="en">Platform Integrations</h1>
+        <h1 data-lang="vi">Các Nền Tảng Tích Hợp</h1>
+        <p class="lead" data-lang="en">Each platform connector operates as an independent module with isolated permissions, OAuth credentials, API quotas, publishing policies, token refresh rules, and error monitoring.</p>
+        <p class="lead" data-lang="vi">Mỗi nền tảng vận hành như một module kết nối độc lập với quyền hạn, OAuth, hạn mức API, quy tắc xuất bản, chu kỳ làm mới token và giám sát lỗi tách biệt hoàn toàn.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container doc-body">
+        <article class="card" id="youtube">
+          <span class="badge badge-active">Active Integration</span>
+          <h2>YouTube (YouTube Data API v3 &amp; YouTube Analytics API v2)</h2>
+          <p data-lang="en">AI Content Factory Local connects to owner-authorized YouTube channels via OAuth 2.0 to automate video delivery and performance auditing:</p>
+          <p data-lang="vi">AI Content Factory Local kết nối với các kênh YouTube được chủ sở hữu ủy quyền thông qua OAuth 2.0 để hỗ trợ tải video và theo dõi hiệu suất:</p>
+          <ul data-lang="en">
+            <li><strong>Video Upload &amp; Metadata:</strong> Uploads original rendered videos (defaulting to Private or owner-approved scheduled release), custom thumbnails, titles, descriptions, and tags.</li>
+            <li><strong>Channel Verification &amp; Isolation:</strong> Verifies exact channel identity before every upload across 5 active channels (Zen Horizon, Nhà Ở và Du Lịch, Hải Trần BĐS, World Exposed, Detective Rex), with architectural capacity for 5 reserved slots (Channel 06–10).</li>
+            <li><strong>Analytics &amp; Management:</strong> Reads channel/video statistics and manages playlists or comments strictly on authorized channels.</li>
+          </ul>
+          <ul data-lang="vi">
+            <li><strong>Tải video &amp; Metadata:</strong> Tải lên video gốc đã hoàn thiện (mặc định ở chế độ Private hoặc lịch đã duyệt), ảnh thu nhỏ (thumbnail), tiêu đề, mô tả và thẻ.</li>
+            <li><strong>Xác minh &amp; Cô lập kênh:</strong> Khóa định danh Channel ID trước mỗi lần tải lên trên 5 kênh đang hoạt động và kiến trúc mở rộng 5 vị trí dự phòng (Channel 06–10).</li>
+            <li><strong>Thống kê &amp; Quản trị:</strong> Đọc chỉ số kênh/video và quản lý danh sách phát hoặc bình luận chỉ trên các kênh đã ủy quyền.</li>
+          </ul>
+          <p style="margin-top: 14px;"><a href="/privacy/youtube/">Read YouTube API Privacy Disclosures &rarr;</a></p>
+        </article>
+
+        <article class="card" id="facebook">
+          <span class="badge badge-active">Active Integration</span>
+          <h2>Facebook Pages (Meta Graph API)</h2>
+          <p data-lang="en">AI Content Factory Local integrates with authorized owner-managed Facebook Fanpages via the Meta Graph API to cross-publish original short-form Reels and long-form direct videos:</p>
+          <p data-lang="vi">AI Content Factory Local tích hợp với các Facebook Fanpage thuộc quyền quản lý của chủ sở hữu qua Meta Graph API để đăng tải Reels và video trực tiếp:</p>
+          <ul data-lang="en">
+            <li><strong>Scoped Page Access:</strong> Uses isolated per-Page access tokens with strict Page ID lock verification before publishing.</li>
+            <li><strong>Publishing &amp; Verification:</strong> Supports resumable binary video upload for Reels and direct videos, plus post-publish status checks.</li>
+            <li><strong>Compliance Readiness:</strong> Provides a dedicated Privacy Policy, Terms of Service, and Data Deletion Instructions URL. If a future Meta App configuration requires a dynamic Data Deletion Callback endpoint, a separate HTTPS backend service will be evaluated and deployed rather than simulated on this static website.</li>
+          </ul>
+          <ul data-lang="vi">
+            <li><strong>Quyền truy cập theo từng Trang:</strong> Sử dụng Page Access Token tách biệt kèm kiểm tra khóa Page ID nghiêm ngặt trước khi đăng.</li>
+            <li><strong>Đăng tải &amp; Xác minh:</strong> Hỗ trợ tải tệp nhị phân theo phiên cho Reels và video dài, kèm kiểm tra trạng thái sau khi đăng.</li>
+            <li><strong>Tuân thủ chính sách Meta:</strong> Cung cấp đầy đủ URL Chính sách bảo mật, Điều khoản sử dụng và Hướng dẫn xóa dữ liệu. Nếu cấu hình Meta App về sau yêu cầu Callback động, hệ thống sẽ triển khai backend HTTPS riêng hợp lệ thay vì giả lập trên website tĩnh.</li>
+          </ul>
+          <p style="margin-top: 14px;"><a href="/privacy/facebook/">Read Meta / Facebook Privacy Disclosures &rarr;</a></p>
+        </article>
+
+        <article class="card" id="tiktok">
+          <span class="badge badge-planned">Planned Integration — Not Currently Active</span>
+          <h2>TikTok (Login Kit &amp; Content Posting API — Planned)</h2>
+          <div class="callout callout-warn" style="margin: 12px 0;">
+            <span data-lang="en"><strong>Current Status:</strong> TikTok API integration is <strong>not active</strong>. No TikTok user data is collected, accessed, or processed at this time.</span>
+            <span data-lang="vi"><strong>Trạng thái hiện tại:</strong> Tích hợp TikTok API <strong>chưa hoạt động</strong>. Hệ thống hiện không thu thập, truy cập hay xử lý bất kỳ dữ liệu TikTok nào.</span>
+          </div>
+          <p data-lang="en">This portal prepares the Official Website, Privacy Policy, Terms of Service, and URL verification readiness required before applying for future TikTok Developer integration. Any future activation of TikTok Login Kit or Content Posting API will depend strictly on TikTok's official App Review and approval, and this documentation will be updated to match the approved scopes before live use.</p>
+          <p data-lang="vi">Cổng thông tin này chuẩn bị sẵn Official Website, Chính sách bảo mật, Điều khoản sử dụng và khả năng xác minh URL trước khi đăng ký tích hợp TikTok Developer về sau. Mọi việc kích hoạt Login Kit hoặc Content Posting API trong tương lai chỉ diễn ra sau khi có phê duyệt chính thức từ TikTok và tài liệu sẽ được cập nhật khớp thực tế.</p>
+          <p style="margin-top: 14px;"><a href="/privacy/tiktok/">Read TikTok Planned Integration Notice &rarr;</a></p>
+        </article>
+
+        <article class="card" id="instagram">
+          <span class="badge badge-planned">Planned Integration — Not Currently Active</span>
+          <h2>Instagram (Planned Expansion via Meta)</h2>
+          <p data-lang="en"><strong>Current Status:</strong> Planned integration only. No Instagram API permissions are currently activated, and no Instagram accounts are connected for automated publishing.</p>
+          <p data-lang="vi"><strong>Trạng thái hiện tại:</strong> Chỉ ở mức chuẩn bị kiến trúc mở rộng. Chưa kích hoạt bất kỳ quyền Instagram API mới nào và chưa kết nối tự động đăng tài khoản Instagram nào.</p>
+          <p data-lang="en">When explicitly approved by the owner in the future, Instagram Reels publishing will operate as an isolated connector module via Meta's official Instagram API with Facebook Login for Business, using linked Professional (Creator/Business) accounts and strictly adhering to Meta Platform Terms.</p>
+          <p data-lang="vi">Khi được chủ sở hữu phê duyệt kích hoạt về sau, tính năng đăng Instagram Reels sẽ hoạt động dưới dạng module kết nối độc lập thông qua Instagram API chính thức của Meta (Facebook Login for Business) cho tài khoản Chuyên nghiệp đã liên kết.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI Content Factory Local &middot; Operated by Hai Tran</span>
+        <span><a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/data-deletion/">Data Deletion</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
