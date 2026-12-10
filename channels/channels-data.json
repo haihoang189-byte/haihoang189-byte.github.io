@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-10T09:46:59+07:00",
+  "active_channel_count": 5,
+  "business_email": "hoang.trando2013@gmail.com",
+  "channels": [
+    {
+      "slug": "zen_horizon",
+      "channel_name": "Zen Horizon",
+      "youtube_handle": "@zenhorizon2024",
+      "verified_youtube_url": "https://www.youtube.com/@zenhorizon2024",
+      "description_vi": "Phật pháp và những bài học cuộc sống, câu chuyện nhân quả, lòng tốt, sự tỉnh thức và triết lý sống an lạc.",
+      "description_en": "Buddhist wisdom, everyday life lessons, stories of karma, kindness, mindfulness, and peaceful philosophy of living.",
+      "language": "Vietnamese (vi)",
+      "language_code": "vi",
+      "categories_vi": [
+        "Phật pháp & Bài học cuộc sống",
+        "Câu chuyện nhân quả",
+        "Lòng tốt & Sự tỉnh thức",
+        "Triết lý sống"
+      ],
+      "categories_en": [
+        "Buddhist Philosophy & Life Lessons",
+        "Stories of Karma & Kindness",
+        "Mindfulness & Awakening",
+        "Reflective Storytelling"
+      ],
+      "avatar": "/assets/channels/zen-horizon.jpg",
+      "facebook_url": "https://www.facebook.com/ZenHorizon2026",
+      "tiktok_url": null,
+      "public_contact_email": "hoang.trando2013@gmail.com",
+      "public_business_phone": null,
+      "featured_videos": [
+        {
+          "video_id": "v1sbB7R_Z1I",
+          "title": "Người Cha Giấu Tờ Di Chúc Rỗng Thử Lòng Ba Đứa Con — Cái Kết Khiến Cả Nhà Bật Khóc",
+          "url": "https://www.youtube.com/watch?v=v1sbB7R_Z1I",
+          "format": "Shorts"
+        },
+        {
+          "video_id": "7IkcxEd7TAY",
+          "title": "Vì sao nỗi sợ mất mát lại khiến ta thêm đau khổ? Bí ẩn quy luật vô thường",
+          "url": "https://www.youtube.com/watch?v=7IkcxEd7TAY",
+          "format": "Longform"
+        }
+      ]
+    },
+    {
+      "slug": "nha_o_va_du_lich",
+      "channel_name": "Nhà Ở và Du Lịch",
+      "youtube_handle": "@nhaovadulich",
+      "verified_youtube_url": "https://www.youtube.com/@nhaovadulich",
+      "description_vi": "Du lịch tự lái, review cung đường thực tế, ô tô, công nghệ xe, luật giao thông và kỹ năng lái xe xử lý tình huống an toàn.",
+      "description_en": "Road trips, real route reviews, automobiles, vehicle technology, traffic laws, safe driving skills, and emergency road scenarios.",
+      "language": "Vietnamese (vi)",
+      "language_code": "vi",
+      "categories_vi": [
+        "Du lịch & Review cung đường",
+        "Ô tô & Công nghệ xe",
+        "Luật giao thông",
+        "Kỹ năng lái xe an toàn"
+      ],
+      "categories_en": [
+        "Travel & Route Reviews",
+        "Automobiles & Car Technology",
+        "Traffic Laws",
+        "Safe Driving & Road Scenarios"
+      ],
+      "avatar": "/assets/channels/nha-o-va-du-lich.jpg",
+      "facebook_url": "https://www.facebook.com/NhaOvaDuLich",
+      "tiktok_url": null,
+      "public_contact_email": "hoang.trando2013@gmail.com",
+      "public_business_phone": null,
+      "featured_videos": [
+        {
+          "video_id": "oX3UxfJMvC0",
+          "title": "Khám phá cung đường đi Vũng Tàu chỉ với 2 tiếng",
+          "url": "https://www.youtube.com/watch?v=oX3UxfJMvC0",
+          "format": "Longform"
+        },
+        {
+          "video_id": "zldayDDoBtg",
+          "title": "Né Kẹt Xe Mai Chí Thọ? Khám Phá Đường Trần Bạch Đằng Mới Ở Quận 2, TP.HCM!",
+          "url": "https://www.youtube.com/watch?v=zldayDDoBtg",
+          "format": "Longform"
+        }
+      ]
+    },
+    {
+      "slug": "hai_tran_bds",
+      "channel_name": "Hải Trần BĐS",
+      "youtube_handle": "@haitranbds2026",
+      "verified_youtube_url": "https://www.youtube.com/@haitranbds2026",
+      "description_vi": "Bất động sản, kinh tế, tài chính cá nhân, quản lý dòng tiền, tư duy tài chính và những bài học đầu tư thực tế giúp tránh rủi ro, lừa đảo.",
+      "description_en": "Real estate, macroeconomics, personal finance, cash flow management, financial mindset, practical investing lessons, and scam prevention.",
+      "language": "Vietnamese (vi)",
+      "language_code": "vi",
+      "categories_vi": [
+        "Bất động sản & Kinh tế",
+        "Tài chính cá nhân & Dòng tiền",
+        "Tư duy tài chính",
+        "Bài học đầu tư & Tránh lừa đảo"
+      ],
+      "categories_en": [
+        "Real Estate & Economy",
+        "Personal Finance & Cash Flow",
+        "Financial Mindset",
+        "Investing & Scam Prevention"
+      ],
+      "avatar": "/assets/channels/hai-tran-bds.jpg",
+      "facebook_url": null,
+      "tiktok_url": null,
+      "public_contact_email": "hoang.trando2013@gmail.com",
+      "public_business_phone": null,
+      "featured_videos": [
+        {
+          "video_id": "IXVTUDvA2iA",
+          "title": "Doanh nghiệp chủ động ứng phó biến động tỷ giá cuối năm 2026",
+          "url": "https://www.youtube.com/watch?v=IXVTUDvA2iA",
+          "format": "Longform"
+        },
+        {
+          "video_id": "Bw7JgZO-GWA",
+          "title": "Lãi suất huy động 2027 biến động ra sao? MBS dự báo chi tiết",
+          "url": "https://www.youtube.com/watch?v=Bw7JgZO-GWA",
+          "format": "Longform"
+        }
+      ]
+    },
+    {
+      "slug": "world_exposed",
+      "channel_name": "World Exposed",
+      "youtube_handle": "@theworldexposed-h7u",
+      "verified_youtube_url": "https://www.youtube.com/@theworldexposed-h7u",
+      "description_vi": "Science, technology, engineering, how things work, nature, and exploration explained through clear visual documentaries and verified facts.",
+      "description_en": "Science, technology, engineering, how things work, nature, and exploration explained through clear visual documentaries and verified facts.",
+      "language": "English (en)",
+      "language_code": "en",
+      "categories_vi": [
+        "Science & Technology",
+        "Engineering",
+        "How Things Work",
+        "Nature & Exploration"
+      ],
+      "categories_en": [
+        "Science & Technology",
+        "Engineering",
+        "How Things Work",
+        "Nature & Exploration"
+      ],
+      "avatar": "/assets/channels/world-exposed.jpg",
+      "facebook_url": null,
+      "tiktok_url": null,
+      "public_contact_email": "hoang.trando2013@gmail.com",
+      "public_business_phone": null,
+      "featured_videos": [
+        {
+          "video_id": "P06491YbwwA",
+          "title": "How Ancient Rome Built Roads That Lasted 2,000 Years",
+          "url": "https://www.youtube.com/watch?v=P06491YbwwA",
+          "format": "Longform"
+        },
+        {
+          "video_id": "RgLC-Fz0Jj0",
+          "title": "The Tiny Invention That Helped Humans Survive the Ice Age",
+          "url": "https://www.youtube.com/watch?v=RgLC-Fz0Jj0",
+          "format": "Shorts"
+        }
+      ]
+    },
+    {
+      "slug": "detective_rex",
+      "channel_name": "Detective Rex",
+      "youtube_handle": "@detectiverex2025",
+      "verified_youtube_url": "https://www.youtube.com/@detectiverex2025",
+      "description_vi": "Prehistoric survival, ancient humans, wildlife, human evolution, and exploration of ancient environments told through hand-drawn visual storytelling.",
+      "description_en": "Prehistoric survival, ancient humans, wildlife, human evolution, and exploration of ancient environments told through hand-drawn visual storytelling.",
+      "language": "English (en)",
+      "language_code": "en",
+      "categories_vi": [
+        "Prehistoric Survival",
+        "Ancient Humans & Human Evolution",
+        "Wildlife",
+        "Exploration & Ancient Environments"
+      ],
+      "categories_en": [
+        "Prehistoric Survival",
+        "Ancient Humans & Human Evolution",
+        "Wildlife",
+        "Exploration & Ancient Environments"
+      ],
+      "avatar": "/assets/channels/detective-rex.jpg",
+      "facebook_url": null,
+      "tiktok_url": null,
+      "public_contact_email": "hoang.trando2013@gmail.com",
+      "public_business_phone": null,
+      "featured_videos": [
+        {
+          "video_id": "B322uIxZPRM",
+          "title": "48 Hours Trapped in a Blizzard: A Car Survival Story",
+          "url": "https://www.youtube.com/watch?v=B322uIxZPRM",
+          "format": "Longform"
+        },
+        {
+          "video_id": "moLAIobIPrY",
+          "title": "72 Hours Without Power: What Actually Fails First in Your Home",
+          "url": "https://www.youtube.com/watch?v=moLAIobIPrY",
+          "format": "Longform"
+        }
+      ]
+    }
+  ]
+}

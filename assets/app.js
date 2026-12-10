@@ -41,5 +41,24 @@
         menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
       });
     }
+
+    // Channel language filter on /channels/ (zero cookies, client-side only)
+    var filterBtns = document.querySelectorAll("[data-channel-filter]");
+    var channelCards = document.querySelectorAll("[data-channel-lang]");
+    if (filterBtns.length && channelCards.length) {
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = btn.getAttribute("data-channel-filter");
+          filterBtns.forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+          });
+          channelCards.forEach(function (card) {
+            var lang = card.getAttribute("data-channel-lang");
+            card.style.display = (target === "all" || lang === target) ? "" : "none";
+          });
+        });
+      });
+    }
   });
 })();
