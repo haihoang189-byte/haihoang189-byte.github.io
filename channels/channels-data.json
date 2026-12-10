@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-10T09:46:59+07:00",
+  "generated_at": "2026-12-10T10:38:51+07:00",
   "active_channel_count": 5,
   "business_email": "hoang.trando2013@gmail.com",
   "channels": [
@@ -70,7 +70,7 @@
       "facebook_url": "https://www.facebook.com/NhaOvaDuLich",
       "tiktok_url": null,
       "public_contact_email": "hoang.trando2013@gmail.com",
-      "public_business_phone": null,
+      "public_business_phone": "0915 915 174",
       "featured_videos": [
         {
           "video_id": "oX3UxfJMvC0",
@@ -111,7 +111,7 @@
       "facebook_url": null,
       "tiktok_url": null,
       "public_contact_email": "hoang.trando2013@gmail.com",
-      "public_business_phone": null,
+      "public_business_phone": "0915 915 174",
       "featured_videos": [
         {
           "video_id": "IXVTUDvA2iA",
