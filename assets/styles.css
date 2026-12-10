@@ -25,6 +25,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -492,6 +493,9 @@ html[data-active-lang="vi"] [data-lang="vi"] { display: revert; }
   display: flex;
   flex-direction: column;
   gap: 16px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 .channel-card:hover {
@@ -664,7 +668,10 @@ html[data-active-lang="vi"] [data-lang="vi"] { display: revert; }
 }
 
 @media (max-width: 720px) {
-  .grid-2, .grid-3, .grid-4, .footer-grid { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .grid-4, .channel-grid, .footer-grid { grid-template-columns: 1fr; }
+  .container { padding: 0 16px; }
+  .channel-card { padding: 18px; }
+  .channel-links .btn { width: 100%; }
   .nav-links {
     display: none;
     position: absolute;
