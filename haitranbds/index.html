@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hải Trần BĐS — Tư Vấn Pháp Lý & Tài Chính Căn Hộ Khu Đông TP.HCM</title>
+  <meta name="description" content="Hải Trần BĐS — Chuyên gia tư vấn pháp lý, tài chính vay mua nhà và phân tích dự án Khu Đông TP.HCM (The Privé, A&K Tower, Happy One Elite, Green SkyLine). Zalo/Hotline: 0915 915 174." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1320;
+      --card: #121d2f;
+      --card-hover: #182740;
+      --border: rgba(212, 175, 55, 0.22);
+      --gold: #e5c158;
+      --gold-strong: #d4af37;
+      --text: #f3f6fb;
+      --muted: #a9b8cf;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #172742 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 18px 64px; }
+    .hero { text-align: center; margin-bottom: 28px; }
+    .avatar {
+      width: 118px; height: 118px; border-radius: 50%; object-fit: cover;
+      border: 3px solid var(--gold); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.6px;
+      text-transform: uppercase; color: var(--gold);
+      background: rgba(212, 175, 55, 0.12); border: 1px solid var(--border);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.3px; margin-bottom: 8px; }
+    .subtitle { color: var(--muted); font-size: 15px; max-width: 560px; margin: 0 auto 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; font-weight: 700; font-size: 14px;
+      padding: 12px 20px; border-radius: 12px; transition: 0.2s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #e7c664, #c59824); color: #0b1320;
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.28);
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .btn-outline {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+    }
+    .btn-outline:hover { background: var(--card-hover); border-color: var(--gold); }
+    .socials {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 34px;
+    }
+    .social-card {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;
+      padding: 12px 10px; text-align: center; text-decoration: none; color: var(--text);
+      font-size: 13px; font-weight: 600; transition: 0.2s ease;
+    }
+    .social-card span { display: block; font-size: 11px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+    .social-card:hover { border-color: var(--gold); background: var(--card-hover); transform: translateY(-2px); }
+    .section-title {
+      font-size: 18px; font-weight: 700; margin: 28px 0 14px;
+      display: flex; align-items: center; gap: 10px; color: var(--gold);
+    }
+    .section-title::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .card {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; padding: 18px; transition: 0.2s ease;
+    }
+    .card:hover { border-color: var(--border); }
+    .card h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; color: #ffffff; }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 600; color: var(--gold);
+      background: rgba(212, 175, 55, 0.12); padding: 2px 8px; border-radius: 6px; margin-bottom: 8px;
+    }
+    .card p { font-size: 13.5px; color: var(--muted); }
+    .article {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; padding: 20px; margin-bottom: 14px;
+    }
+    .article-meta { font-size: 12px; color: var(--gold); font-weight: 600; margin-bottom: 6px; }
+    .article h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; line-height: 1.4; }
+    .article p { font-size: 14px; color: #d5e0f0; margin-bottom: 10px; }
+    .article ul { padding-left: 18px; margin-bottom: 10px; color: #d5e0f0; font-size: 14px; }
+    .article li { margin-bottom: 6px; }
+    footer {
+      text-align: center; margin-top: 38px; padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.08); color: var(--muted); font-size: 12.5px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    @media (max-width: 640px) {
+      .socials { grid-template-columns: repeat(2, 1fr); }
+      .grid-2 { grid-template-columns: 1fr; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img src="./avatar.jpg" alt="Hải Trần BĐS" class="avatar" />
+      <div><span class="badge">Chuyên Gia Pháp Lý &amp; Tài Chính BĐS</span></div>
+      <h1>Hải Trần BĐS</h1>
+      <p class="subtitle">
+        Đồng hành cùng anh chị chọn căn hộ ở thực, kiểm tra hồ sơ pháp lý và hoạch định dòng tiền vay mua nhà an toàn tại Khu Đông TP.HCM.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://zalo.me/0915915174" target="_blank" rel="noopener">Nhắn Zalo Tư Vấn 1-1</a>
+        <a class="btn btn-outline" href="tel:0915915174">Gọi Trực Tiếp: 0915 915 174</a>
+      </div>
+    </header>
+
+    <section class="socials" aria-label="Các kênh chính thức">
+      <a class="social-card" href="https://www.youtube.com/@haitranbds2026" target="_blank" rel="noopener">
+        YouTube <span>@haitranbds2026</span>
+      </a>
+      <a class="social-card" href="https://www.facebook.com/bdscaocapsaigon2026/" target="_blank" rel="noopener">
+        Fanpage <span>Hải Trần BĐS</span>
+      </a>
+      <a class="social-card" href="https://www.tiktok.com/@haitranbds2" target="_blank" rel="noopener">
+        TikTok <span>@haitranbds2</span>
+      </a>
+      <a class="social-card" href="https://www.instagram.com/haihoang189/" target="_blank" rel="noopener">
+        Instagram <span>@haihoang189</span>
+      </a>
+    </section>
+
+    <h2 class="section-title">4 Dự Án Khu Đông Đang Theo Dõi Chuyên Sâu</h2>
+    <section class="grid-2">
+      <div class="card">
+        <span class="tag">Đầu Tư &amp; Tích Sản Quận 2</span>
+        <h3>The Privé (Nam Rạch Chiếc)</h3>
+        <p>Bán đảo compound 3 mặt sông, liền kề lõi Thủ Thiêm &amp; nút giao An Phú, pháp lý đủ điều kiện bán (VB 3126/SXD), vùng giá cạnh tranh so với cụm dự án Quận 2.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Ở Thực Cửa Ngõ Khu Đông</span>
+        <h3>A&amp;K Tower (Thuận An)</h3>
+        <p>Mật độ xây dựng 42,35%, 27% công viên cây xanh, hệ tiện ích 4 tầng có hồ bơi 45m &amp; trạm sạc xe điện, bảo hành kết cấu 60 tháng.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Pháp Lý Minh Bạch 2026</span>
+        <h3>Happy One Elite (Vạn Xuân Group)</h3>
+        <p>Hoàn thiện đủ 4 mốc pháp lý 2026 (Chủ trương, QH 1/500, Giao đất, Miễn GPXD), lộ trình thanh toán giãn tới 2029 tối ưu dòng tiền gia đình trẻ.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Thiết Kế Japandi — Cho Thuê Tốt</span>
+        <h3>Green SkyLine (TBS Land)</h3>
+        <p>Phong cách tối giản Japandi, danh mục vật liệu bàn giao chọn lọc (Blum, Hafele, Panasonic, gỗ chuẩn E1), phù hợp gia đình trẻ và chuyên gia thuê.</p>
+      </div>
+    </section>
+
+    <h2 class="section-title">Góc Nhìn Thị Trường &amp; Tài Chính 2027</h2>
+
+    <article class="article">
+      <div class="article-meta">Phân Bổ Tài Sản • 2027</div>
+      <h3>Dòng tiền năm 2027: Giữ Vàng, gửi tiết kiệm hay chuyển sang BĐS ở thực?</h3>
+      <p>Sai lầm phổ biến nhất khi bước vào chu kỳ mới là dồn 100% tài sản vào một kênh duy nhất. Thay vì "chọn 1 bỏ 2", cấu trúc dòng tiền an toàn nên chia theo 3 lớp:</p>
+      <ul>
+        <li><strong>Lớp phòng thủ (Vàng):</strong> Bảo hiểm trước tỷ giá và lạm phát, thanh khoản nhanh; không vay mượn mua đuổi khi giá tăng nóng.</li>
+        <li><strong>Lớp thanh khoản (Tiết kiệm 6–12 tháng):</strong> Tấm đệm bảo vệ gia đình để không bao giờ bị ép bán tháo tài sản khi cần vốn gấp.</li>
+        <li><strong>Lớp tích lũy dài hạn (BĐS ở thực 3–5 năm):</strong> Ưu tiên căn hộ pháp lý rõ ràng, kết nối hạ tầng thật tại Khu Đông có nhu cầu ở và cho thuê bền vững.</li>
+      </ul>
+    </article>
+
+    <article class="article">
+      <div class="article-meta">Quản Trị Rủi Ro Vay Mua Nhà • Khu Đông</div>
+      <h3>Mua căn hộ Khu Đông năm 2027: Đừng chỉ nhìn lãi ưu đãi, hãy qua bộ lọc 35 – 40 – 12</h3>
+      <p>Trước khi đặt cọc bất kỳ dự án nào, hãy tự kiểm tra sức khỏe tài chính gia đình bằng 3 con số kỷ luật:</p>
+      <ul>
+        <li><strong>35% vốn tự có tối thiểu:</strong> Tiền mặt sẵn sàng, chưa tính thuế phí sang tên và nội thất cơ bản khi nhận nhà.</li>
+        <li><strong>40% trần trả nợ / thu nhập ròng:</strong> Tính ở kịch bản lãi suất thả nổi cộng thêm biên dự phòng 2%/năm.</li>
+        <li><strong>12 tháng quỹ dự phòng:</strong> Khoản tiền mặt riêng đủ chi tiêu và trả góp trọn 1 năm để luôn an tâm khi thu nhập biến động.</li>
+      </ul>
+      <p>Cần bảng so sánh đơn giá thực tế hoặc tính thử kịch bản dòng tiền từng dự án? Nhắn trực tiếp Zalo <strong>0915 915 174</strong> để nhận bộ tài liệu đối chiếu miễn phí.</p>
+    </article>
+
+    <footer>
+      © 2026 Hải Trần BĐS • Chia sẻ kiến thức pháp lý &amp; tài chính bất động sản thực tế.<br />
+      <a href="../privacy/">Chính sách quyền riêng tư</a> · <a href="../terms/">Điều khoản sử dụng</a>
+    </footer>
+  </main>
+</body>
+</html>
